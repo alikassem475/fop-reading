@@ -1,0 +1,374 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Friends of Palestine Society Reading</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: full-width bands (tinted keffiyeh hero, tricolour strip, green ticker, dark "looking back" band, green join band) on flag-derived colours; flag, keffiyeh fishnet and tatreez stitch are the only motifs. */
+:root{
+  --bg:#F6F5F0; --card:#FFFFFF; --fg:#12150E; --muted:#555C4D; --line:#D9DCD0; --soft:#E8EDE0;
+  --green:#007A3D; --green-ink:#FFFFFF; --red:#CE1126; --red-ink:#FFFFFF;
+  --band:#12150E; --band-fg:#F3F4EE; --band-muted:#B7BEAB; --band-card:#1D2217; --band-line:#343C2B; --band-accent:#FF6B78;
+  --flag-edge:rgba(18,21,14,.28);
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --kef:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Cpath d='M0 0L20 20M20 0L0 20' stroke='black' stroke-width='1.2'/%3E%3Crect x='8' y='8' width='4' height='4'/%3E%3C/svg%3E");
+  --stitch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18'%3E%3Cpath d='M18 1l3 3-3 3-3-3zM18 11l3 3-3 3-3-3zM9 6h3v3H9zM24 6h3v3h-3zM0 6h3v3H0zM33 6h3v3h-3zM12 3h3v3h-3zM21 3h3v3h-3zM12 9h3v3h-3zM21 9h3v3h-3z'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D100A; --card:#161B11; --fg:#EEF0E7; --muted:#A2AA97; --line:#2A3323; --soft:#1B2315;
+    --green:#3FBF74; --green-ink:#05140B; --red:#FF5A67; --red-ink:#1A0508;
+    --band:#050703; --band-fg:#F3F4EE; --band-muted:#A9B09E; --band-card:#12170E; --band-line:#2A3323;
+    --flag-edge:rgba(255,255,255,.35);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D100A; --card:#161B11; --fg:#EEF0E7; --muted:#A2AA97; --line:#2A3323; --soft:#1B2315;
+  --green:#3FBF74; --green-ink:#05140B; --red:#FF5A67; --red-ink:#1A0508;
+  --band:#050703; --band-fg:#F3F4EE; --band-muted:#A9B09E; --band-card:#12170E; --band-line:#2A3323;
+  --flag-edge:rgba(255,255,255,.35);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:400 1rem/1.65 var(--body);margin:0}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.02}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+
+/* dark band scope: re-points the tokens so everything inside reads on dark */
+.band-dark{--bg:var(--band);--fg:var(--band-fg);--muted:var(--band-muted);--card:var(--band-card);--line:var(--band-line);--flag-edge:rgba(255,255,255,.4);background:var(--band);color:var(--band-fg);position:relative;overflow:hidden}
+
+/* motifs */
+.pat{position:absolute;inset:0;background:currentColor;-webkit-mask-image:var(--kef);mask-image:var(--kef);-webkit-mask-size:20px 20px;mask-size:20px 20px;pointer-events:none}
+.stitch{display:block;height:18px;background:var(--red);-webkit-mask-image:var(--stitch);mask-image:var(--stitch);-webkit-mask-size:36px 18px;mask-size:36px 18px;-webkit-mask-repeat:repeat-x;mask-repeat:repeat-x}
+.stitch.acc{background:var(--band-accent)}
+.tri{height:14px;background:linear-gradient(#000 0 33.33%,#fff 33.33% 66.66%,#007A3D 66.66%);border-block:1px solid var(--flag-edge)}
+.flag{display:block;aspect-ratio:2/1;max-width:100%;border:1px solid var(--flag-edge);flex:none}
+
+/* top bar */
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-block:.7rem}
+.brand{font:800 1.05rem/1 var(--display);font-stretch:110%;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;display:flex;gap:.7rem;align-items:center}
+.brand .flag{width:2.2rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem}
+nav a{font:500 .9rem var(--body);text-decoration:none;padding:.4rem .75rem;border-radius:2px;color:var(--muted)}
+nav a:hover{color:var(--fg)}
+nav a[aria-current="page"]{color:var(--green-ink);background:var(--green)}
+
+.view{display:none}
+.view.on{display:block}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--bg)}
+.hero .pat{color:var(--fg);opacity:.09}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 25%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:2.5rem;align-items:center;padding-block:3.5rem 4rem}
+@media (min-width:820px){.hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}}
+.hero .copy{display:grid;gap:1.4rem;min-width:0}
+.kicker{font:500 .8rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(2.4rem,8vw,5rem);font-weight:900;font-stretch:112%;text-transform:uppercase;letter-spacing:-.01em;overflow-wrap:break-word}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{max-width:52ch;font-size:1.15rem;color:var(--muted)}
+.hero .big-flag{width:100%;max-width:380px;justify-self:center;border:0;box-shadow:0 0 0 1px var(--flag-edge),14px 14px 0 var(--green);transform:rotate(-2.5deg);transition:transform .3s}
+.hero .big-flag:hover{transform:rotate(0)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;font:600 .95rem var(--body);text-decoration:none;padding:.8rem 1.35rem;border-radius:2px;background:var(--green);color:var(--green-ink);border:2px solid var(--green)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--fg)}
+.btn.light{background:var(--green-ink);color:var(--green);border-color:var(--green-ink)}
+.btn:hover{filter:brightness(1.12)}
+
+/* ticker */
+.marquee{background:var(--green);color:var(--green-ink);overflow:hidden;padding-block:.8rem}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.group{display:flex;gap:2rem;padding-right:2rem}
+.group span{font:800 1.15rem/1 var(--display);font-stretch:112%;text-transform:uppercase;letter-spacing:.04em;display:flex;align-items:center;gap:2rem;white-space:nowrap}
+.group span::after{content:"";width:.55rem;height:.55rem;background:currentColor;transform:rotate(45deg)}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding-inline:16px}.group:nth-child(2){display:none}.group{flex-wrap:wrap;justify-content:center;row-gap:.5rem}}
+
+/* sections */
+section.s{padding-block:3.5rem}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:.5rem 1rem;margin-bottom:1.75rem}
+.sec-head p{color:var(--muted);max-width:52ch}
+h2.sec{font-size:clamp(1.9rem,5vw,3rem);font-weight:900;font-stretch:110%;text-transform:uppercase;margin-bottom:.4rem}
+a.more{font:500 .9rem var(--mono);text-decoration:underline;text-underline-offset:4px}
+
+/* page header band */
+.phead{padding-block:3.5rem 3rem}
+.phead .pat{color:var(--band-fg);opacity:.08}
+.phead .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem}
+.phead h2{font-size:clamp(2.4rem,8vw,5rem);font-weight:900;font-stretch:112%;text-transform:uppercase;margin-block:.5rem .75rem}
+.phead p{color:var(--muted);max-width:54ch}
+.phead .flag{width:clamp(96px,16vw,150px)}
+
+/* event cards */
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:1.5rem}
+.ev{--acc:var(--green);--acc-ink:var(--green-ink);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.ev:nth-child(3n+2){--acc:var(--red);--acc-ink:var(--red-ink)}
+.ev:nth-child(3n+3){--acc:var(--fg);--acc-ink:var(--bg)}
+.ev:hover{transform:translateY(-4px);box-shadow:7px 7px 0 var(--acc)}
+.ev-top{position:relative;overflow:hidden;background:var(--acc);color:var(--acc-ink);padding:1.25rem;min-height:9rem;display:flex;flex-direction:column;justify-content:flex-end;gap:.35rem}
+.ev-top .pat{opacity:.16}
+.ev-top b,.ev-top span{position:relative}
+.ev-top b{font:900 clamp(2.8rem,6vw,3.6rem)/.95 var(--display);font-stretch:112%;text-transform:uppercase}
+.ev-top span{font:500 .78rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.ev-body{padding:1.25rem 1.25rem 1.5rem;display:flex;flex-direction:column;gap:.6rem}
+.ev-type{font:500 .75rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.ev h3{font-size:1.4rem;font-weight:800}
+.ev p{color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:.35rem .5rem}
+.tag{font:500 .75rem var(--mono);padding:.15rem .5rem;background:var(--soft);border-radius:2px}
+
+/* past cards */
+.past{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1.5rem}
+.pcard{--acc:var(--green);--acc-ink:var(--green-ink);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.pcard:nth-child(3n+2){--acc:var(--red);--acc-ink:var(--red-ink)}
+.pcard:nth-child(3n+3){--acc:var(--fg);--acc-ink:var(--bg)}
+.pcard:hover{transform:translateY(-4px);box-shadow:7px 7px 0 var(--acc)}
+.pcard .art{position:relative;overflow:hidden;aspect-ratio:16/9;max-width:100%;display:flex;align-items:flex-end;padding:1rem;background:var(--acc);color:var(--acc-ink)}
+.pcard .art .pat{opacity:.16}
+.pcard .art span{position:relative;font:900 clamp(2.6rem,7vw,3.6rem)/.95 var(--display);font-stretch:112%;text-transform:uppercase}
+.pcard .body{padding:1.1rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.5rem}
+.pcard h3{font-size:1.3rem;font-weight:800}
+.pcard p{color:var(--muted);font-size:.95rem}
+.pcard .when{font:500 .78rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hl{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:.25rem}
+.hl div{font:500 .8rem var(--mono);color:var(--muted)}
+.hl b{display:block;font:800 1.6rem/1 var(--display);color:var(--fg)}
+
+/* who we are */
+.about{display:grid;gap:3rem;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.about{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+.prose p+p{margin-top:1.1rem}
+.prose p{max-width:62ch}
+.prose p.big{font:800 clamp(1.5rem,3.4vw,2.1rem)/1.2 var(--display);margin-bottom:1.4rem;max-width:28ch;text-wrap:balance}
+.do{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem;align-self:start}
+.do div{--acc:var(--green);background:var(--card);border:1px solid var(--line);border-top:6px solid var(--acc);padding:1.1rem 1.1rem 1.25rem}
+.do div:nth-child(4n+2){--acc:var(--red)}
+.do div:nth-child(4n+3){--acc:var(--fg)}
+.do div:nth-child(4n+4){--acc:var(--muted)}
+.do h3{font-size:1.15rem;font-weight:900;text-transform:uppercase;font-stretch:108%;margin-bottom:.3rem}
+.do p{color:var(--muted);font-size:.95rem}
+.teaser{display:grid;gap:1.5rem;grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:820px){.teaser{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}
+.teaser p.big{font:800 clamp(1.5rem,3.4vw,2.2rem)/1.2 var(--display);text-wrap:balance}
+
+/* join band */
+.join{position:relative;overflow:hidden;background:var(--green);color:var(--green-ink)}
+.join .pat{color:var(--green-ink);opacity:.1}
+.join .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem 2rem;padding-block:3.5rem}
+.join h2{font-size:clamp(2.2rem,7vw,4rem);font-weight:900;font-stretch:112%;text-transform:uppercase;margin-bottom:.6rem}
+.join p{max-width:46ch;font-size:1.05rem}
+
+footer.band-dark .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 1.5rem;padding-block:1.75rem calc(1.75rem + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.85rem}
+footer .brandline{display:flex;align-items:center;gap:.75rem;color:var(--fg);font:800 .95rem var(--display);font-stretch:110%;text-transform:uppercase}
+footer .brandline .flag{width:2.2rem}
+
+@media (prefers-reduced-motion:no-preference){.view.on{animation:rise .35s ease-out}@keyframes rise{from{opacity:.001;transform:translateY(6px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){.ev,.pcard,.hero .big-flag{transition:none}}
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#home"><svg class="flag" viewBox="0 0 6 3" role="img" aria-label="Flag of Palestine"><rect width="6" height="1" fill="#000"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#007A3D"/><path d="M0 0L2 1.5 0 3z" fill="#CE1126"/></svg>Friends of Palestine · Reading</a>
+    <nav aria-label="Main">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#events" data-nav="events">Upcoming events</a>
+      <a href="#past" data-nav="past">Past events</a>
+      <a href="#about" data-nav="about">Who we are</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <div class="view" id="view-home">
+    <section class="hero" aria-label="Welcome">
+      <div class="pat" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="copy">
+          <div class="kicker">University of Reading Students' Union society</div>
+          <h1>Friends of <em>Palestine</em> Society</h1>
+          <p class="lead">A student-led society at the University of Reading. We run talks, film nights, fundraisers and cultural events, and we welcome anyone who wants to learn, listen and take part.</p>
+          <div class="actions">
+            <a class="btn" href="#events">See upcoming events</a>
+            <a class="btn ghost" href="#about">Who we are</a>
+          </div>
+        </div>
+        <svg class="flag big-flag" viewBox="0 0 6 3" role="img" aria-label="Flag of Palestine"><rect width="6" height="1" fill="#000"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#007A3D"/><path d="M0 0L2 1.5 0 3z" fill="#CE1126"/></svg>
+      </div>
+    </section>
+    <div class="tri" aria-hidden="true"></div>
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <div class="group"><span>Educate</span><span>Celebrate</span><span>Fundraise</span><span>Connect</span><span>Stand together</span></div>
+        <div class="group"><span>Educate</span><span>Celebrate</span><span>Fundraise</span><span>Connect</span><span>Stand together</span></div>
+      </div>
+    </div>
+
+    <section class="s" aria-label="Upcoming events">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><h2 class="sec">Coming up</h2><p>The next events on our calendar.</p></div>
+          <a class="more" href="#events">All upcoming events →</a>
+        </div>
+        <div class="ev-grid" id="home-events"></div>
+      </div>
+    </section>
+
+    <section class="s band-dark" aria-label="Past events">
+      <div class="pat" aria-hidden="true" style="color:var(--band-fg);opacity:.05"></div>
+      <div class="wrap" style="position:relative">
+        <span class="stitch acc" aria-hidden="true" style="margin-bottom:2.5rem"></span>
+        <div class="sec-head">
+          <div><h2 class="sec">Looking back</h2><p>Highlights from events we have held.</p></div>
+          <a class="more" href="#past">All past events →</a>
+        </div>
+        <div class="past" id="home-past"></div>
+      </div>
+    </section>
+
+    <section class="s" aria-label="About the society">
+      <div class="wrap teaser">
+        <p class="big">Students at the University of Reading, standing in solidarity with the people of Palestine.</p>
+        <div style="display:grid;gap:1.1rem;justify-items:start">
+          <p style="color:var(--muted)">You do not need any prior knowledge to join us. If you are curious, you are welcome.</p>
+          <a class="btn" href="#about">Who we are</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="join" aria-label="Join us">
+      <div class="pat" aria-hidden="true"></div>
+      <div class="wrap">
+        <div><h2>Join us</h2><p>Follow us on Instagram for event announcements and updates.</p></div>
+        <a class="btn light" href="https://www.instagram.com/uor_friendsofpalestine/" target="_blank" rel="noopener">@uor_friendsofpalestine</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- UPCOMING -->
+  <div class="view" id="view-events">
+    <section class="phead band-dark" aria-label="Upcoming events heading">
+      <div class="pat" aria-hidden="true"></div>
+      <div class="wrap">
+        <div><div class="kicker">Calendar</div><h2>Upcoming events</h2><p>Everything we have planned. Events are open to all students and staff unless the listing says otherwise.</p></div>
+        <svg class="flag" viewBox="0 0 6 3" role="img" aria-label="Flag of Palestine"><rect width="6" height="1" fill="#000"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#007A3D"/><path d="M0 0L2 1.5 0 3z" fill="#CE1126"/></svg>
+      </div>
+    </section>
+    <div class="tri" aria-hidden="true"></div>
+    <section class="s"><div class="wrap"><div class="ev-grid" id="all-events"></div></div></section>
+  </div>
+
+  <!-- PAST -->
+  <div class="view" id="view-past">
+    <section class="phead band-dark" aria-label="Past events heading">
+      <div class="pat" aria-hidden="true"></div>
+      <div class="wrap">
+        <div><div class="kicker">Archive</div><h2>Past events</h2><p>A look at what we have done together.</p></div>
+        <svg class="flag" viewBox="0 0 6 3" role="img" aria-label="Flag of Palestine"><rect width="6" height="1" fill="#000"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#007A3D"/><path d="M0 0L2 1.5 0 3z" fill="#CE1126"/></svg>
+      </div>
+    </section>
+    <div class="tri" aria-hidden="true"></div>
+    <section class="s"><div class="wrap"><div class="past" id="all-past"></div></div></section>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="view" id="view-about">
+    <section class="phead band-dark" aria-label="Who we are heading">
+      <div class="pat" aria-hidden="true"></div>
+      <div class="wrap">
+        <div><div class="kicker">About the society</div><h2>Who we are</h2></div>
+        <svg class="flag" viewBox="0 0 6 3" role="img" aria-label="Flag of Palestine"><rect width="6" height="1" fill="#000"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#007A3D"/><path d="M0 0L2 1.5 0 3z" fill="#CE1126"/></svg>
+      </div>
+    </section>
+    <div class="tri" aria-hidden="true"></div>
+    <section class="s">
+      <div class="wrap about">
+        <div class="prose">
+          <p class="big">We are students at the University of Reading standing in solidarity with the people of Palestine.</p>
+          <p>Friends of Palestine Society is a student-run society at the University of Reading. We bring students together to learn about Palestinian history, culture and current events, and to act on what we learn.</p>
+          <p>Our events include talks and panel discussions, film screenings, cultural evenings, fundraisers and awareness campaigns. We work with other societies and with the Students' Union, and we aim to keep every event welcoming, respectful and open to people of all backgrounds and beliefs.</p>
+          <p>You do not need any prior knowledge to join us. If you are curious, you are welcome.</p>
+        </div>
+        <div class="do" aria-label="What we do">
+          <div><h3>Educate</h3><p>Talks, discussions and speakers that give context and room for questions.</p></div>
+          <div><h3>Celebrate</h3><p>Food, music, art and film that share Palestinian culture.</p></div>
+          <div><h3>Fundraise</h3><p>Bake sales, collections and campaigns that support humanitarian causes.</p></div>
+          <div><h3>Connect</h3><p>Socials and joint events with other societies on campus.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="join" aria-label="Join us">
+      <div class="pat" aria-hidden="true"></div>
+      <div class="wrap">
+        <div><h2>Join us</h2><p>Follow us on Instagram for event announcements and updates.</p></div>
+        <a class="btn light" href="https://www.instagram.com/uor_friendsofpalestine/" target="_blank" rel="noopener">@uor_friendsofpalestine</a>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="band-dark">
+  <div class="tri" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="brandline"><svg class="flag" viewBox="0 0 6 3" role="img" aria-label="Flag of Palestine"><rect width="6" height="1" fill="#000"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#007A3D"/><path d="M0 0L2 1.5 0 3z" fill="#CE1126"/></svg>Friends of Palestine Society</span>
+    <span>University of Reading · A student society of the Students' Union</span>
+  </div>
+</footer>
+
+<script>
+/* ===== EDIT YOUR CONTENT HERE ===== */
+var UPCOMING = [
+  {big:"Soon",small:"Date to be announced",title:"Paint and Sip",type:"Social",text:"Date and venue to be announced. Follow us for updates."},
+  {big:"Soon",small:"Date to be announced",title:"Movie Night",type:"Film",text:"Date and venue to be announced. Follow us for updates."},
+  {big:"Nov",small:"2026 · Date to be announced",title:"Talk by a Speaker from Friends of Al-Aqsa",type:"Talk",text:"A speaker from Friends of Al-Aqsa will give a talk to students. Date and venue to be announced."}
+];
+var PAST = [
+  {title:"National March for Palestine",when:"Saturday 10 October 2026",big:"March",text:"Took place in London, marking three years since the escalation of the conflict in Gaza.",hl:[]},
+  {title:"First Meet and Greet",when:"Tuesday 6 October 2026",big:"Meet",text:"Our first meet and greet at the University of Reading.",hl:[]}
+];
+/* ================================== */
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function eventHTML(e){
+  var top=e.d?'<b>'+esc(e.d)+'</b><span>'+esc(e.day)+' '+esc(e.m)+' '+esc(e.y)+'</span>':'<b>'+esc(e.big)+'</b><span>'+esc(e.small)+'</span>';
+  var tags=(e.time?'<span class="tag">'+esc(e.time)+'</span>':'')+(e.place?'<span class="tag">'+esc(e.place)+'</span>':'');
+  return '<article class="ev"><div class="ev-top"><div class="pat" aria-hidden="true"></div>'+top+'</div>'+
+  '<div class="ev-body"><span class="ev-type">'+esc(e.type)+'</span><h3>'+esc(e.title)+'</h3><p>'+esc(e.text)+'</p>'+(tags?'<div class="meta">'+tags+'</div>':'')+'</div></article>';
+}
+function pastHTML(p){
+  var hl=p.hl.map(function(h){return '<div><b>'+esc(h[0])+'</b>'+esc(h[1])+'</div>'}).join('');
+  return '<article class="pcard"><div class="art"><div class="pat" aria-hidden="true"></div><span>'+esc(p.big)+'</span></div>'+
+  '<div class="body"><span class="when">'+esc(p.when)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.text)+'</p>'+(hl?'<div class="hl">'+hl+'</div>':'')+'</div></article>';
+}
+document.getElementById("home-events").innerHTML=UPCOMING.slice(0,3).map(eventHTML).join("");
+document.getElementById("all-events").innerHTML=UPCOMING.map(eventHTML).join("");
+document.getElementById("home-past").innerHTML=PAST.map(pastHTML).join("");
+document.getElementById("all-past").innerHTML=PAST.map(pastHTML).join("");
+
+var VIEWS=["home","events","past","about"];
+function show(){
+  var h=(location.hash||"#home").replace("#","");
+  if(VIEWS.indexOf(h)<0)h="home";
+  VIEWS.forEach(function(v){
+    document.getElementById("view-"+v).classList.toggle("on",v===h);
+  });
+  document.querySelectorAll("nav a").forEach(function(a){
+    if(a.getAttribute("data-nav")===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+  });
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",show);
+show();
+</script>
+
+</body></html>
